@@ -1,0 +1,26 @@
+name: LL
+options:
+  bundleIdPrefix: com.ll
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  LL:
+    type: application
+    platform: iOS
+    sources:
+      - path: LLApp
+        excludes:
+          - Resources/LL.html
+    resources:
+      - path: LLApp/Resources/LL.html
+    info:
+      path: LLApp/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ll.messenger
+        PRODUCT_NAME: LL
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: NO
